@@ -1,0 +1,8 @@
+kivy==2.3.0
+kivymd==1.2.0
+pyjnius==1.6.1
+plyer==2.1.0
+reportlab==4.2.5
+arabic-reshaper==3.0.0
+python-bidi==0.4.2
+pillow==10.4.0
